@@ -1,0 +1,133 @@
+@font-face {
+    font-family: "DM Sans";
+    src: url("/src/assets/fonts/DMSans-9ptRegular.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: "DM Sans";
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.content {
+    width: 816px;
+}
+
+.team-block__title {
+    display: flex;
+    justify-content: center;
+    margin: 90px 0px 20px 0px;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 52px;
+    color: #1E0E62;
+}
+
+.team-block__text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 815px;
+    padding: 0px 40px;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 32px;
+    color: #15143966;
+}
+
+.team-block__button {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0px 0px 0px;   
+}
+
+button {
+    width: auto;
+    height: auto;
+    border-color: #EBEAED;
+    border: 2px solid #EBEAED;
+    border-radius: 100px;
+    background-color: #FFFFFF;
+    color: #1E0E62;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 26px;
+    padding: 5px 30px;
+}
+
+.blocks {
+    display: flex;
+    justify-content: center;
+}
+
+.card1,
+.card2,
+.card3 {
+    width: 370px;
+    height: auto;
+    margin: 70px 0px 0px 0px;
+    border: 2px solid #EBEAED;
+    border-radius: 10px;
+}
+
+.card1__img {
+    display: flex;
+    justify-content: center;
+    padding: 35px;
+}
+
+.card1__title {
+    display: flex;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 32px;
+    color: #1E0E62;
+}
+
+.card1__text {
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 26px;
+    color: #15143966;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    margin-top: 10px;
+
+}
+
+.card2 {
+    margin-right: 25px;
+    margin-left: 25px;
+}
+
+.link-site {
+    display: inline-block; 
+}
+
+.card1__link {
+    display: flex;
+    justify-content: space-around;
+    padding: 0px 20px;
+}
+
+.bordered1 {
+    width: 370px;
+    height: 2px;
+    background-color: #EBEAED;
+    
+}
+
+.bordered2 {
+    width: 2px;
+    height: 50px;
+    background-color: #EBEAED;
+}
